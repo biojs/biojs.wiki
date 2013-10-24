@@ -33,6 +33,8 @@ Tutorials by John Gomez
 * [Chromosome component] (http://biosual.blogspot.co.uk/2012/05/chromosome-component.html)
 
 ## Presentations and workshops
-* [BioJS workshop June 2012](BioJS-workshop-June-2012)
+* [BioJS workshop - June 2013] (http://www.biotnet.org/training-materials/biojs)
+** [Survey] (http://www.ebi.ac.uk/~rafael/talks/2013-06-17_workshop_biojs/EMBL-EBI%20BioJS%20Workshop%2017th%20June%202013%20Participant%20Survey%20.pdf)
 * [ISMB Talk - July 2012] (http://www.ebi.ac.uk/~rafael/talks/2012-07-15_talk_ismb_biojs/biojs_rjimenez_ismb_02.pdf)
-* [BioJS Sketchnote by Francis Rowland] (http://www.flickr.com/photos/francisrowland/7407095724/sizes/o/in/set-72157630205678288/)
+* [BioJS workshop - June 2012](BioJS-workshop-June-2012)
+ ** [BioJS Sketchnote by Francis Rowland] (http://www.flickr.com/photos/francisrowland/7407095724/sizes/o/in/set-72157630205678288/)
