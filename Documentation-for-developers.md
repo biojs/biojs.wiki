@@ -1,7 +1,5 @@
-## Documents
 * [Specification] (https://docs.google.com/document/d/1gG036Bvwl4i-KX5BTHddGzeE_5eospL-864BrnsAS_s/edit)
 * [API documentation] (http://www.ebi.ac.uk/Tools/biojs/jsdoc/index.html)
-* [Registry versioning (proposal)] (https://docs.google.com/document/d/10MTAdg_KB_awpKVXwQYjXXhq08rJf3Eu4w0ruelPN2I/edit)
 
 ## Tutorials
 Tutorials by Leyla J Garcia and Rafael C Jimenez
@@ -38,3 +36,6 @@ Tutorials by John Gomez
 * [ISMB Talk - July 2012] (http://www.ebi.ac.uk/~rafael/talks/2012-07-15_talk_ismb_biojs/biojs_rjimenez_ismb_02.pdf)
 * [BioJS workshop - June 2012](BioJS-workshop-June-2012)
  ** [BioJS Sketchnote by Francis Rowland] (http://www.flickr.com/photos/francisrowland/7407095724/sizes/o/in/set-72157630205678288/)
+
+## Proposals
+* [Registry versioning] (https://docs.google.com/document/d/10MTAdg_KB_awpKVXwQYjXXhq08rJf3Eu4w0ruelPN2I/edit)
