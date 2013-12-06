@@ -12,6 +12,8 @@ Optionally you could request to be a contributor and create a branch inside the 
 2. [Create a component] (https://github.com/biojs/biojs/wiki/Documentation#tutorials) or make changes in the new branch
 3. Test and verify everything is fine before merging with the master
 
+If you are new to GitHub, here nice short practical introduction of 15 minutes: http://try.github.io/levels/1/challenges/1
+
 
 ## How to get a component deployed in the registry
 
