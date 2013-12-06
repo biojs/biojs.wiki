@@ -1,6 +1,6 @@
 * [Specification] (https://docs.google.com/document/d/1gG036Bvwl4i-KX5BTHddGzeE_5eospL-864BrnsAS_s/edit)
 * [API documentation] (http://www.ebi.ac.uk/Tools/biojs/jsdoc/index.html)
-* How to get a new BioJS component into GitHub and deploy it into the BioJS registry
+* [How to get a new BioJS component into GitHub and deploy it into the BioJS registry] (https://github.com/biojs/biojs/wiki/How-to-get-a-new-BioJS-component-into-GitHub-and-deploy-it-into-the-BioJS-registry)
 
 ## Tutorials
 Tutorials by Leyla J Garcia and Rafael C Jimenez
