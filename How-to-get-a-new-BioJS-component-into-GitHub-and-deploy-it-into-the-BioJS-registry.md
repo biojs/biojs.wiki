@@ -17,7 +17,7 @@ If you are new to GitHub, here nice short practical introduction of 15 minutes: 
 
 ## How to get a component deployed in the registry
 
-### Deploy your won registry
+### Deploy your own registry
 
 You could have a BioJS registry deployed in your own web server.
 
