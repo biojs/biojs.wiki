@@ -1,5 +1,8 @@
 BioJS is a community project aiming to create a collection of JavaScript components to present biological information following a common guideline. This workshop aims to introduce the BioJS project and provide enough skills to use BioJS components. For people interested in contributing to BioJS we will also provide a hello world tutorial to quickly have a taste on how to create a BioJS component. 
 
+## Learning Objectives
+Understand how to use BioJS components and get a taste on how to create a BioJS component. 
+
 ## Agenda
 
 * [Introduction to the BioJS Project](http://www.mygoblet.org/sites/default/files/materrials/2014-01-23-biojs-eagle.pptx) - 30 minutes ([Manuel Corpas](http://www.tgac.ac.uk/bioinformatics/genome-analysis/manuel-corpas/))
