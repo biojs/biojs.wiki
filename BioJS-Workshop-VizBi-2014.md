@@ -28,3 +28,4 @@ BioJS is a community project aiming to create a collection of JavaScript compone
 
 * [BioJS Registry](http://www.ebi.ac.uk/Tools/biojs/registry/)
 * [F1000Research BioJS Article Collection ](http://f1000research.com/article-collections/BioJS)
+* [BioJS Google Group Mail List for Developers](https://groups.google.com/d/forum/biojs‎)
