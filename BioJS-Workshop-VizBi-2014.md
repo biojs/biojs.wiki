@@ -2,12 +2,12 @@ BioJS is a community project aiming to create a collection of JavaScript compone
 
 ## Agenda
 
-* [Introduction to the BioJS Project](http://www.mygoblet.org/sites/default/files/materrials/2014-01-23-biojs-eagle.pptx) - 30 minutes (Manuel)
-* [How to use a BioJS component](https://drive.google.com/folderview?id=0BwQjGlo8IqkWbGgtM2NQeG9OV2c&usp=sharing) - 30 minutes (Anil + Rafa) 
-* How to integrate multiple BioJS components - 30 minutes (Jose)
-* A biological version of "Hello World" component - 30 minutes (Rafa)
-* Delivering the registry to test your component - 10 minutes (Guy)
-* Wrap-up - 10 minutes (Rafa+Manuel)
+* [Introduction to the BioJS Project](http://www.mygoblet.org/sites/default/files/materrials/2014-01-23-biojs-eagle.pptx) - 30 minutes ([Manuel Corpas](http://www.tgac.ac.uk/bioinformatics/genome-analysis/manuel-corpas/))
+* [How to use a BioJS component](https://drive.google.com/folderview?id=0BwQjGlo8IqkWbGgtM2NQeG9OV2c&usp=sharing) - 30 minutes ([Anil Thanki](http://www.tgac.ac.uk/bioinformatics/sequencing-informatics/core-bioinformatics/anil-thanki/) + [Rafael Jiménez](http://www.ebi.ac.uk/about/people/rafael-jimenez)) 
+* How to integrate multiple BioJS components - 30 minutes ([José Villaveces](http://www.biochem.mpg.de/205324/employee_page?c=1812377&employee_id=26848))
+* A biological version of "Hello World" component - 30 minutes (Rafael Jiménez)
+* Delivering the registry to test your component - 10 minutes ([Guy Yachdav](http://www.linkedin.com/in/gyachdav))
+* Wrap-up - 10 minutes (Rafael Jiménez + Manuel Corpas)
 
 ## Participants
 
