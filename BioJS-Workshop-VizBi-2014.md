@@ -27,6 +27,9 @@ Understand how to use BioJS components and get a taste on how to create a BioJS 
 * Radoslaw Suchecki - University of Adelaide
 * Catherine Leroy	- Wellcome Trust Sanger Institute
 
+## Component Ideas
+* Fill your own
+
 ## Links
 
 * [BioJS Registry](http://www.ebi.ac.uk/Tools/biojs/registry/)
