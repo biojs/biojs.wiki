@@ -1,3 +1,5 @@
+BioJS is a community project aiming to create a collection of JavaScript components to present biological information following a common guideline. This workshop aims to introduce the BioJS project and provide enough skills to use BioJS components. For people interested in contributing to BioJS we will also provide a hello world tutorial to quickly have a taste on how to create a BioJS component. 
+
 ## Agenda
 
 * [Introduction to the BioJS Project](http://www.mygoblet.org/sites/default/files/materrials/2014-01-23-biojs-eagle.pptx) - 30 minutes (Manuel)
@@ -22,3 +24,7 @@
 * Radoslaw Suchecki - University of Adelaide
 * Catherine Leroy	- Wellcome Trust Sanger Institute
 
+## Links
+
+* [BioJS Registry](http://www.ebi.ac.uk/Tools/biojs/registry/)
+* [F1000Research BioJS Article Collection ](http://f1000research.com/article-collections/BioJS)
