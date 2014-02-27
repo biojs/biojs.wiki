@@ -35,3 +35,4 @@ Understand how to use BioJS components and get a taste on how to create a BioJS 
 * [BioJS Registry](http://www.ebi.ac.uk/Tools/biojs/registry/)
 * [F1000Research BioJS Article Collection ](http://f1000research.com/article-collections/BioJS)
 * [BioJS Google Group Mail List for Developers](https://groups.google.com/d/forum/biojs‎)
+* [2014 BioJS Google Summer of Code](https://rostlab.org/services/biojs/gsoc.html)
