@@ -6,7 +6,7 @@ Understand how to use BioJS components and get a taste on how to create a BioJS 
 ## Agenda
 
 * [Introduction to the BioJS Project](http://www.mygoblet.org/sites/default/files/materrials/2014-01-23-biojs-eagle.pptx) - 30 minutes ([Manuel Corpas](http://www.tgac.ac.uk/bioinformatics/genome-analysis/manuel-corpas/))
-* [How to use a BioJS component](https://drive.google.com/folderview?id=0BwQjGlo8IqkWbGgtM2NQeG9OV2c&usp=sharing) - 30 minutes ([Anil Thanki](http://www.tgac.ac.uk/bioinformatics/sequencing-informatics/core-bioinformatics/anil-thanki/) + [Rafael Jiménez](http://www.ebi.ac.uk/about/people/rafael-jimenez)) 
+* [How to use a BioJS component](https://googledrive.com/host/0BwQjGlo8IqkWbGgtM2NQeG9OV2c/) - 30 minutes ([Anil Thanki](http://www.tgac.ac.uk/bioinformatics/sequencing-informatics/core-bioinformatics/anil-thanki/) + [Rafael Jiménez](http://www.ebi.ac.uk/about/people/rafael-jimenez)) 
 * [How to integrate multiple BioJS components](http://dachstein.biochem.mpg.de:8080/biojs/) - 30 minutes ([José Villaveces](http://www.biochem.mpg.de/205324/employee_page?c=1812377&employee_id=26848))
 * A biological version of "Hello World" component - 30 minutes (Rafael Jiménez)
 * [Deploy your component into the BioJS Registry](http://rostlab.org/~gyachdav/talks/install_biojs.html) - 10 minutes ([Guy Yachdav](http://www.linkedin.com/in/gyachdav))
