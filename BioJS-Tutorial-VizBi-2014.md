@@ -28,9 +28,6 @@ Understand how to use BioJS components and get a taste on how to create a BioJS 
 * Radoslaw Suchecki - University of Adelaide
 * Catherine Leroy	- Wellcome Trust Sanger Institute
 
-## Component Ideas
-* Fill your own
-
 ## Links
 
 * [BioJS Registry](http://www.ebi.ac.uk/Tools/biojs/registry/)
@@ -38,3 +35,16 @@ Understand how to use BioJS components and get a taste on how to create a BioJS 
 * [BioJS Google Group Mail List for Developers](https://groups.google.com/d/forum/biojs‎)
 * [2014 BioJS Google Summer of Code](https://rostlab.org/services/biojs/gsoc.html)
 * [Technology overview](http://biojs.github.io/biojs/tutorials/vizbi2014/technology_overview.pdf)
+
+## Pics
+![](http://corpasfoo.files.wordpress.com/2014/03/biojs-tut-vizbi.jpg?w=800)
+![](http://corpasfoo.files.wordpress.com/2014/03/biojs-tut-vizbi-1.jpg?w=800)
+![](http://corpasfoo.files.wordpress.com/2014/03/biojs-tut-vizbi-3.jpg?w=800)
+![](http://corpasfoo.files.wordpress.com/2014/03/biojs-tut-vizbi-4.jpg?w=800)
+![](http://corpasfoo.files.wordpress.com/2014/03/biojs-tut-vizbi-5.jpg?w=800)
+![](http://corpasfoo.files.wordpress.com/2014/03/biojs-tut-vizbi-12.jpg?w=800)
+![](http://corpasfoo.files.wordpress.com/2014/03/biojs-tut-vizbi-6.jpg?w=800)
+![](http://corpasfoo.files.wordpress.com/2014/03/biojs-tut-vizbi-7.jpg?w=800)
+![](http://corpasfoo.files.wordpress.com/2014/03/biojs-tut-vizbi-8.jpg?w=800)
+![](http://corpasfoo.files.wordpress.com/2014/03/biojs-tut-vizbi-9.jpg?w=800)
+![](http://corpasfoo.files.wordpress.com/2014/03/biojs-tut-vizbi-11.jpg?w=800)
