@@ -5,7 +5,7 @@
 ## Tutorials
 Tutorials by Leyla J Garcia and Rafael C Jimenez
 
-* [Introduction to the BioBJ project] (http://www.biotnet.org/training-materials/biojs)
+* [Introduction to the BioJS project] (http://www.biotnet.org/training-materials/biojs)
 * [Using Biojs components, the Sequence Component case] (http://www.ebi.ac.uk/Tools/biojs/tutorials/2013-06-17_biojs_workshop/usingSequenceComponentTutorial.html) [(Example)] (http://www.ebi.ac.uk/Tools/biojs/tutorials/2013-06-17_biojs_workshop/integratingTwoComponentsTutorial_proxyTest.html)
 * [Integrating two components, the Sequence Component and 3D Structure case] (http://www.ebi.ac.uk/Tools/biojs/tutorials/2013-06-17_biojs_workshop/integratingTwoComponentsTutorial.html) [(Example)] (http://www.ebi.ac.uk/Tools/biojs/tutorials/2013-06-17_biojs_workshop/integratingTwoComponentsTutorial_proxyTest.html)
 * [Install BioJS] (http://www.ebi.ac.uk/Tools/biojs/tutorials/2013-06-17_biojs_workshop/ebiWorkshopBiojsInstall.html)
