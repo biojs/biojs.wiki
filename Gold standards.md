@@ -10,6 +10,9 @@ Our recommended gold standard:
 * testing framework: mocha?
 * CI server: travis?
 * Linting?
+* Visualisation: D3?
+* Contribution Guidelines: in addition to those included in README (https://github.com/biojs/biojs)?
+
 
 (feel free to continue)
 
