@@ -6,7 +6,7 @@
 
 ### Another good examples
 
-* (biojs-rest-psicquic)[https://github.com/jmVillaveces/biojs-rest-psicquic)
+* [biojs-rest-psicquic](https://github.com/jmVillaveces/biojs-rest-psicquic)
 
 (add your component to this list)
 
