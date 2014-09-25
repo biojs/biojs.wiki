@@ -73,7 +73,7 @@ For more infos see [biojs-events](https://github.com/biojs/biojs-events)
 ### 6. Merge the default config
 
 You need to extend your default options array with the user input.
-There a > 100 ways to do it, here are two. Of course you would need to install the lib (`npm install <pkg> --save`).
+There are > 100 ways to do it, here are two. Of course you would need to install the lib (`npm install <pkg> --save`).
 
 using a js-extend (light-weight)
 
