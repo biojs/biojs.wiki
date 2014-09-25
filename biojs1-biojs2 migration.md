@@ -12,7 +12,7 @@
 
 This is guide is work in progress. Please add your own experiences and comments to make it better.
 
-0. Requirements
+### 0. Requirements
 
 ```
 sudo npm install -g slush slush-biojs
