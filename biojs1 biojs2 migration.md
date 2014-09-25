@@ -14,6 +14,16 @@ This is guide is work in progress. Please add your own experiences and comments 
 
 ### 0. Requirements
 
+1) `node` (V8 JavaScript runtime enviroment) and npm (node's package manager)
+
+See our [installation guide](http://edu.biojs.net/series/101/20_getting_started.html)
+
+2) `gulp` (node build tool, like `make`, `ant` or `mvn`)
+
+Gulp is automatically installed within your local project.
+(It is a dependency of your project)
+
+3) `slush` (project bootstraper, helps you to create your first package)
 ```
 sudo npm install -g slush slush-biojs
 ```
