@@ -7,6 +7,7 @@ All articles with `biojs1-.*` are most likely deprecated.
 Interesting topics
 --------------------
 
-[FAQ](FAQ)
+* [Common error messages](Common-error-messages)
+* [FAQ](FAQ)
 
   
