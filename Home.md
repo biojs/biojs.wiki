@@ -1,1 +1,7 @@
 Welcome to the biojs wiki!
+
+This wiki is a bit unstructured, but feel free to improve it.
+
+All articles with `biojs1-.*` are deprecated.
+
+  
