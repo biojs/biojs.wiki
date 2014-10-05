@@ -1,6 +1,5 @@
 
-
-#### `npm WARN optional dep failed, continuing fsevents@0.2.1``
+##### `npm WARN optional dep failed, continuing fsevents@0.2.1``
 
 tl;dr: ignore it - it just means you don't use OS X.
 
