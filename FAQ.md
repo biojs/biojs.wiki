@@ -2,10 +2,6 @@
 
 We realised that a custom (buggy) implentation of the Observer pattern is too hard to maintain. For more info see our [wiki](https://github.com/biojs/biojs2/wiki/Event-systems)
 
-> How do I create a new package?
-
-We have a [beginners guide](http://edu.biojs.net/tutorials/02_howtoCreate.html).
-
 > Where should I publish my package on github?
 
 We try to keep popular / "recommended" components under the biojs account (e.g `biojs-events`)
