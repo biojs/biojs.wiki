@@ -1,7 +1,6 @@
-
 ##### `npm WARN optional dep failed, continuing fsevents@0.2.1``
 
-tl;dr: ignore it - it just means you don't use OS X.
+__tl;dr__: ignore it - it just means you don't use OS X.
 
 
 comes from [watchify](https://www.npmjs.org/package/watchify) which uses --> [chokidar](https://www.npmjs.org/package/chokidar). `Chokidar` has an optional dependency to [fsevents](https://www.npmjs.org/package/fsevents).
