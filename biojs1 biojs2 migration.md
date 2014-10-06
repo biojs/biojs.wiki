@@ -75,7 +75,7 @@ __Important__: We renamed the event methods
 
 ```
 s/addListener/on/g
-s/triggerEvent/trigger/g
+s/raiseEvent/trigger/g
 ```
 
 For more infos see [biojs-events](https://github.com/biojs/biojs-events)
