@@ -126,6 +126,10 @@ Adding UI unit tests might be an overkill in this stage.
 
 If you need help, ping us on gitter, github or via mail.
 
+### 8.b) Possible pitfalls
+
+* add your js dependencies to the [sniper](https://github.com/biojs/biojs-sniper) section of your `package.json`
+
 ### 9. Publish it
 
 ```
