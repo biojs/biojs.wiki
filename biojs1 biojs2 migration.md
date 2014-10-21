@@ -11,7 +11,7 @@
 
 (add your component to this list)
 
-This is guide is work in progress. Please add your own experiences and comments to make it better.
+This guide is a work in progress. Please add your own experiences and comments to make it better.
 
 ### 0. Requirements
 
@@ -29,7 +29,7 @@ Gulp is automatically installed within your local project.
 sudo npm install -g slush slush-biojs
 ```
 
-If you haven't done anything before with Node, you should briefly skip over our [101 intro tutorial](http://edu.biojs.net/series/101/30_package_basics.html).
+If you haven't done anything before with Node, you should have a look at our [101 intro tutorial](http://edu.biojs.net/series/101/30_package_basics.html).
 
 ### 1. Create a new BioJS package
 
@@ -61,7 +61,7 @@ npm install js-class --save
 
 You need to replace all those calls.
 
-### 5. Add event system support
+### 5. Add event support
 
 ```
 npm install biojs-events --save
@@ -79,7 +79,7 @@ s/addListener/on/g
 s/raiseEvent/trigger/g
 ```
 
-For more infos see [biojs-events](https://github.com/biojs/biojs-events)
+For more information see [biojs-events](https://github.com/biojs/biojs-events)
 
 ### 6. Merge the default config
 
