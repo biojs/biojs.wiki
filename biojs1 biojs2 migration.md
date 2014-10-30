@@ -1,4 +1,4 @@
-### Examples for a migrated components
+### Examples for migrated components
 
 * [biojs-vis-sequence](https://github.com/ljgarcia/biojs-vis-sequence)
 * [biojs-vis-chromosome](https://github.com/4ndr01d3/js-components)
