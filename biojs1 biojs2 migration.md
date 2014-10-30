@@ -1,13 +1,11 @@
 ### Examples for a migrated components
 
-* [biojs-vis-feature](https://github.com/greenify/biojs-vis-feature)
-* [biojs-vis-sequence](https://github.com/greenify/biojs-vis-sequence)
+* [biojs-vis-sequence](https://github.com/ljgarcia/biojs-vis-sequence)
 * [biojs-vis-chromosome](https://github.com/4ndr01d3/js-components)
 * [biojs-vis-pdbviewer](https://github.com/sillitoe/biojs-vis-pdbviewer)
-
-### Another good examples
-
+* [biojs-vis-circularfv](https://github.com/jmVillaveces/biojs-vis-circularfv)
 * [biojs-rest-psicquic](https://github.com/jmVillaveces/biojs-rest-psicquic)
+* [biojs-vis-feature](https://github.com/ljgarcia/biojs-vis-feature)
 
 (add your component to this list)
 
