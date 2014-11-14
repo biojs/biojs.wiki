@@ -1,3 +1,16 @@
+
+Pages
+------
+
+* [www](https://github.com/biojs/biojs.net)
+* [edu](https://github.com/biojs/edu)
+* [talks](https://github.com/biojs/talks)
+* [workshop](https://github.com/biojs/biojs-ebi)
+* [style-guide](https://github.com/biojs/style-guide)
+
+Information
+------------
+
 TODO: bridges all of them.
 
 * [Gitter](https://gitter.im/biojs/biojs)
