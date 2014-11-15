@@ -2,11 +2,11 @@
 Repositories
 ------
 
-* [www](https://github.com/biojs/biojs.net)
-* [edu](https://github.com/biojs/edu)
-* [talks](https://github.com/biojs/talks)
-* [workshop](https://github.com/biojs/biojs-ebi)
-* [style-guide](https://github.com/biojs/style-guide)
+* [biojs.net](https://github.com/biojs/biojs.net): general info about Biojs, blog
+* [edu.biojs.net](https://github.com/biojs/edu): educational material
+* [talks](https://github.com/biojs/talks): collection of talks about biojs
+* [workshop](https://github.com/biojs/biojs-ebi): workshop page for biojs
+* [style-guide](https://github.com/biojs/style-guide): JS style guide
 
 Information
 ------------
