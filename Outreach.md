@@ -11,7 +11,7 @@ Pages
 Information
 ------------
 
-TODO: bridges all of them.
+TODO: bridge/combine all of them.
 
 * [Gitter](https://gitter.im/biojs/biojs)
 * [Twitter](https://twitter.com/BiojsLibrary)
