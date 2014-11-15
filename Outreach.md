@@ -1,5 +1,5 @@
 
-Pages
+Repositories
 ------
 
 * [www](https://github.com/biojs/biojs.net)
