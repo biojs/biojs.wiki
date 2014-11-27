@@ -1,0 +1,48 @@
+
+[General](https://www.npmjs.org/doc/files/package.json.html)
+---------- 
+
+* name
+* version
+* description
+* keywords (use "biojs")
+* homepage
+* license
+* contributors
+* main
+* repository
+
+Optional
+---------
+
+* author
+* bugs
+* bin
+* scripts
+* dependencies
+* devDependencies
+
+Contributors
+-------------
+
+````
+[{ "name" : "Barney Rubble"
+, "email" : "b@rubble.com"
+, "url" : "http://barnyrubble.tumblr.com/"
+},{ "name" : "Barney Rubble 2"
+, "email" : "b2@rubble.com"
+, "url" : "http://barnyrubble2.tumblr.com/"
+}]
+````
+
+[Snippets](https://github.com/biojs/biojs-sniper)
+----------------
+
+```
+ "sniper": {
+    "js": ["/build/msa.js"],
+    "css": ["/css/msa.css"],
+    "snippets": ["snippets"],
+    "first": "msa_show_menu"
+  }
+````
