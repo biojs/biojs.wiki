@@ -1,9 +1,20 @@
-[BioJS]
+BioJS
 --------------
 
 * logo: alternative project logo (default: github avatar)
 * registryHeight: height of the registry iFrame for your first example (default: 400)
 
+"biojs": {
+  "logo": "",
+  "registryHeight": "400"
+}
+
+[BioJS2Galaxy](https://github.com/biojs/biojs2galaxy)
+------
+
+"galaxy": {
+  "datatypes": []
+}
 
 [General](https://www.npmjs.org/doc/files/package.json.html)
 ---------- 
