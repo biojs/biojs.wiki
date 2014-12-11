@@ -20,6 +20,15 @@ BioJS
 }
 ```
 
+[Parcelify](https://github.com/rotundasoftware/parcelify)
+-----------
+
+Specify css files for browserify (behaves like main for js)
+
+```
+style: "main.css"
+````
+
 [General](https://www.npmjs.org/doc/files/package.json.html)
 ---------- 
 
