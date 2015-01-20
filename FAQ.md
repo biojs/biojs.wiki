@@ -20,4 +20,4 @@ You are completely free to choose your own awesome name. However if you are a bi
 
 > How to setup continuous integration (or how to get the fancy build badges)?
 
-See the [BioJS 101 Tutorial](http://edu.biojs.net/series/101_graduate/05_publish_it.html).
+See the [BioJS 101 Tutorial](http://edu.biojs.net/series/102/62_continuous_integration.html).
