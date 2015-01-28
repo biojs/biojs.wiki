@@ -1,3 +1,5 @@
+You can find the [biojs1 repo here](https://github.com/biojs/biojs1)
+
 ### Examples for migrated components
 
 * [biojs-vis-sequence](https://github.com/ljgarcia/biojs-vis-sequence)
