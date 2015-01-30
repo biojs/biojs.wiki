@@ -77,3 +77,5 @@ Contributors
     "first": "msa_show_menu"
   }
 ````
+
+(js resources starting with `build` will be ignored at the BioJS registry)
