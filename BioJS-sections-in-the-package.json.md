@@ -3,11 +3,13 @@ BioJS
 
 * logo: alternative project logo (default: github avatar)
 * registryHeight: height of the registry iFrame for your first example (default: 400)
+* events: Array of events that the component can send - will activate the BioJS event console
 
 ```
 "biojs": {
   "logo": "",
-  "registryHeight": "400"
+  "registryHeight": "400",
+  "events: ["event A", "event B"] 
 }
 ```
 
