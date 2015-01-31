@@ -24,3 +24,4 @@ Common problems
 ----------------
 
 * your browser uses caching and you still see the old version - use either the incoginto mode or disable caching in your developer console
+* you can browse the [registry log](http://workmen.biojs.net/logs) ([long list](http://workmen.biojs.net/logs?limit=10000))
