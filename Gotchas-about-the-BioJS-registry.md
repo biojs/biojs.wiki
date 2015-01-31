@@ -14,6 +14,10 @@ The registry
 How to publish
 --------------
 
+```
+npm publish
+```
+
 [See this guide](http://edu.biojs.net/series/101/60_publish_it.html)
 
 Common problems
