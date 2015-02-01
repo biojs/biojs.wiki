@@ -9,7 +9,7 @@ Documentation
 * [Adding CSS stylesheets](Adding-CSS-stylesheets)
 * [BioJS events](BioJS-events)
 * [BioJS sections in the package.json](BioJS-sections-in-the-package.json)
-* [BioJS.io](Gotchas-about-the-BioJS-registry)
+* [BioJS.io & the BioJS registry](Gotchas-about-the-BioJS-registry)
 * [Create component examples (aka snippets)](https://github.com/biojs/biojs-sniper)
 
 Tips & Gotchas
