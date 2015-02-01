@@ -6,11 +6,11 @@ Documentation
 -------------
 
 * [Creating a new BioJS package](https://github.com/biojs/slush-biojs)
-* [Adding CSS stylesheets](Adding-CSS-stylesheets)
-* [BioJS events](BioJS-events)
 * [BioJS sections in the package.json](BioJS-sections-in-the-package.json)
-* [BioJS.io & the BioJS registry](Gotchas-about-the-BioJS-registry)
 * [Create component examples (aka snippets)](https://github.com/biojs/biojs-sniper)
+* [BioJS events](BioJS-events)
+* [Adding CSS stylesheets](Adding-CSS-stylesheets)
+* [BioJS.io & the BioJS registry](Gotchas-about-the-BioJS-registry)
 
 Tips & Gotchas
 ---------------
