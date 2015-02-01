@@ -17,12 +17,7 @@ Tips & Gotchas
 * [Gotchas about the BioJS registry](Gotchas-about-the-BioJS-registry)
 * [I need a npm module for X](I-need-a-npm-module-for-X)
 * [Integration guides with other frameworks](Integration-guides-with-other-frameworks)
-
-Other
--------
-
 * [BioJS services](BioJS-services)
-* [Migration from biojs1 to biojs2](biojs1-biojs2-migration)
 
 Help & support
 --------------------
@@ -30,3 +25,4 @@ Help & support
 * [Common error messages](Common-error-messages)
 * [FAQ](FAQ)
 * [Outreach](Outreach)
+* [Migration from biojs1 to biojs2](biojs1-biojs2-migration)
