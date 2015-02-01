@@ -1,4 +1,4 @@
-Here are three tiny examples:
+This is a list of common scenarios you might face - may this list be with you.
 
 How to have receive a DOM element from the examples?
 --------------------------------------------------------------------------------
