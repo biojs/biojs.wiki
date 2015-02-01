@@ -8,13 +8,13 @@ Documentation
 * [Adding CSS stylesheets](Adding-CSS-stylesheets)
 * [BioJS events](BioJS-events)
 * [BioJS sections in the package.json](BioJS-sections-in-the-package.json)
+* [BioJS.io](Gotchas-about-the-BioJS-registry)
 
 Tips & Gotchas
 ---------------
 
 * [Common code patterns](Common-code-patterns)
 * [Gotchas about reusability](Gotchas-about-reusability)
-* [Gotchas about the BioJS registry](Gotchas-about-the-BioJS-registry)
 * [I need a npm module for X](I-need-a-npm-module-for-X)
 * [Integration guides with other frameworks](Integration-guides-with-other-frameworks)
 * [BioJS services](BioJS-services)
