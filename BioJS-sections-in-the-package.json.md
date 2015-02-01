@@ -1,9 +1,9 @@
 BioJS
 --------------
 
-* logo: alternative project logo (default: github avatar)
-* registryHeight: height of the registry iFrame for your first example (default: 400)
-* publication: PMID (Pubmed Id) to the most recent citation (can also be an array)
+* `logo`: alternative project logo (default: github avatar)
+* `registryHeight`: height of the registry iFrame for your first example (default: 400)
+* `publication`: PMID (Pubmed Id) to the most recent citation (can also be an array)
 
 ```
 "biojs": {
