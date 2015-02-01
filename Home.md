@@ -5,10 +5,12 @@ This is a community-based wiki and we are very happy about anyone making this wi
 Documentation
 -------------
 
+* [Creating a new BioJS package](https://github.com/biojs/slush-biojs)
 * [Adding CSS stylesheets](Adding-CSS-stylesheets)
 * [BioJS events](BioJS-events)
 * [BioJS sections in the package.json](BioJS-sections-in-the-package.json)
 * [BioJS.io](Gotchas-about-the-BioJS-registry)
+* [Create component examples (aka snippets)](https://github.com/biojs/biojs-sniper)
 
 Tips & Gotchas
 ---------------
