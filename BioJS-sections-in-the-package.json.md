@@ -3,7 +3,7 @@ BioJS
 
 * logo: alternative project logo (default: github avatar)
 * registryHeight: height of the registry iFrame for your first example (default: 400)
-* eventInstance: Name of the instance variable to which the BioJS event console should bind to  (note: this is global for all instances - use `//instance=` for only a specific example
+* publication: PMID (Pubmed Id) to the most recent citation (can also be an array)
 
 ```
 "biojs": {
