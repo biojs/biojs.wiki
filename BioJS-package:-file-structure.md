@@ -16,6 +16,8 @@ You probably never have to modify the last two:
 
 * [`examples`][examples] (previously: `snippets`): Folder containing visualization examples
 * `test`: Folder containing unit tests
+* [`css`][css]: Folder contain all stylesheets 
 * `src`: Sometime used as main source folder or by projects with Coffee-Script (those projects transpile the source folder `src` to `lib`)
 
+[css]: https://github.com/biojs/biojs/wiki/Adding-CSS-stylesheets
 [examples]: https://github.com/biojs/biojs-sniper
