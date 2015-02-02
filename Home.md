@@ -2,6 +2,8 @@ Welcome to the biojs wiki!
 
 This is a community-based wiki and we are very happy about anyone making this wiki better :)
 
+(If you create a new page, please put it here in the according category)
+
 Documentation
 -------------
 
@@ -9,6 +11,7 @@ Documentation
 * [BioJS sections in the package.json](BioJS-sections-in-the-package.json)
 * [Create component examples (aka snippets)](https://github.com/biojs/biojs-sniper)
 * [BioJS events](BioJS-events)
+* [BioJS package: file structure](https://github.com/biojs/biojs/wiki/BioJS-package:-file-structure)
 * [Adding CSS stylesheets](Adding-CSS-stylesheets)
 * [BioJS.io & the BioJS registry](Gotchas-about-the-BioJS-registry)
 
