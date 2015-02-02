@@ -1,3 +1,5 @@
+BioJS package should conform to the following file structure.
+
 In almost all packages you will find these following six items:
 
 * [`package.json`][package.json]: Information about your package: author, version, …
