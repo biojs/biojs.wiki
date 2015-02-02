@@ -14,6 +14,8 @@ Backends
 * [slush](https://github.com/biojs/slush-biojs) A bootstrap tool to create BioJS projects
 * [parcelify-cdn](https://github.com/greenify/parcelify-cdn) Parcelify as a service. Provides CSS resources for a package as CDN (like browserify-cdn)
 
+(The registry & workmen both depend on [biojs-util-snippets](https://github.com/biojs/biojs-util-snippets)).
+
 Work in progress
 ----------------
 
