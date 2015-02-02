@@ -74,7 +74,7 @@ Contributors
  "sniper": {
     "js": ["/build/msa.js"],
     "css": ["/css/msa.css"],
-    "snippets": ["snippets"],
+    "snippets": ["examples"],
     "first": "msa_show_menu"
   }
 ````
