@@ -79,4 +79,9 @@ Contributors
   }
 ````
 
-(js resources starting with `build` will be ignored at the BioJS registry)
+optional attributes:
+
+* `buildCSS` (will replace `css`)
+* `buildJS` (will replace `js`)
+
+The `build` attributes can be used to specify alternative locations - in any the registry will ignore js resources starting with `build`.
