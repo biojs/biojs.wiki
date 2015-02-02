@@ -13,6 +13,7 @@ Backends
 * [sniper](https://github.com/biojs/biojs-sniper) The local version of the registry
 * [slush](https://github.com/biojs/slush-biojs) A bootstrap tool to create BioJS projects
 * [parcelify-cdn](https://github.com/greenify/parcelify-cdn) Parcelify as a service. Provides CSS resources for a package as CDN (like browserify-cdn)
+* [stats.biojs.net](https://github.com/biojs/biojs-stats) A tiny tool to generate some statistics about the BioJS packages
 
 (The registry & workmen both depend on [biojs-util-snippets](https://github.com/biojs/biojs-util-snippets)).
 
