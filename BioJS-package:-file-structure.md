@@ -12,6 +12,8 @@ You probably never have to modify the last two:
 * `node_modules`: all npm packages of your packages
 * `build`: target dir for all browserified, minified js or css resources
 
+You can find an overview of all automatically configured npm tasks [here](https://github.com/biojs/slush-biojs).
+
 ### Optionally you might find
 
 * [`examples`][examples] (previously: `snippets`): Folder containing visualization examples
