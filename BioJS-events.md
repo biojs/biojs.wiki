@@ -14,4 +14,12 @@ objs.on("name", function(data) {
 })
 ```
 
+if you want to proxy events:
+
+```
+objs.onAll(function(evtName, data) {
+
+})
+```
+
 [learn more](https://github.com/biojs/biojs-events)
