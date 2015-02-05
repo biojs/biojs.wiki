@@ -1,4 +1,4 @@
-(For visualization snippets, see the [sniper][sniper]).
+(For visualization snippets, see the BioJS [sniper][sniper]).
 [sniper]: https://github.com/greenify/biojs-sniper
 
 General facts
