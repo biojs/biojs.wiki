@@ -15,6 +15,6 @@ The modularity and re-usability is one of the key ideas of BioJS. Maybe it helps
 * Don't use global variables!
 * Consider the div that your application gets as a virtual environment for your component - only modify stuff inside of it
 * A user will instantiate your application (=will call your main class with new) 
-* Don't do crazy shit with the document.body or Function.prototype
+* Don't do crazy shit with document.body or the Function.prototype
 * Don't query the entire web page for DOM elements - an ID is unique. So $('#fancyId') won't work and $(".fancyClass") will return you the objects of all instances
 My advise is to create all the needed DOM elements in your component and save references to the most important ones.
