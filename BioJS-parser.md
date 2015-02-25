@@ -9,3 +9,5 @@ If the file is line-by-line, one should create a `new` instance of the parser.
 
 * `parseLine`: parses another line
 * `result`: returns the current, resulting object of the parsing process.
+
+For an exemplary `generic parser`, have a look at [biojs-io-clustal](https://github.com/greenify/biojs-io-clustal/blob/master/src/generic_reader.coffee)
