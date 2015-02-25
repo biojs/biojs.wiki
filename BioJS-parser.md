@@ -1,0 +1,11 @@
+This is standard is under discussion.
+
+Every BioJS should have the following methods:
+
+* `parse`: Takes in an entire file as string and returns the JSON representation
+* `write`: Takes the JSON representation of a file and writes it in the custom format
+
+If the file is line-by-line, one should create a `new` instance of the parser.
+
+* `parseLine`: parses another line
+* `result`: returns the current, resulting object of the parsing process.
