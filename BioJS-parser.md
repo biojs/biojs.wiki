@@ -1,3 +1,5 @@
+Update: A draft implementation for generic parser is [biojs-io-parser](https://github.com/biojs/biojs-io-parser)
+
 This is standard is under discussion.
 
 Every BioJS should have the following methods:
